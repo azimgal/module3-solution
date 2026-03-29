@@ -1,0 +1,25 @@
+#navbar-menu {
+  background-color: #5a5a5a;
+}
+
+#navbar-menu ul li a {
+  color: #fff;
+}
+
+.menu-item {
+  min-height: 1000px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.menu-chicken {
+  background-color: #f9e4b7;
+}
+
+.menu-beef {
+  background-color: #f4c2c2;
+}
+
+.menu-sushi {
+  background-color: #c2e0f4;
+}
